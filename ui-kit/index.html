@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes visuales para un sistema de rescate y adopción animal.">
+    <title>UI Kit | Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>🐾 Rescate y Adopción Animal</h1>
+            <p>Biblioteca de componentes visuales - UI Kit</p>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <!-- PRESENTACIÓN -->
+        <section class="seccion">
+            <h2>Bienvenido a nuestro Design System</h2>
+            <p>
+                Esta biblioteca contiene componentes visuales reutilizables
+                para mejorar el diseño del sistema de rescate y adopción
+                de animales. Su objetivo es mantener una apariencia ordenada,
+                sencilla y fácil de utilizar.
+            </p>
+        </section>
+
+        <!-- COMPONENTES DE BOTONES -->
+        <section class="seccion">
+            <h2>1. Botones</h2>
+            <p>Ejemplos de botones con diferentes funciones y estilos.</p>
+
+            <div class="grupo-botones">
+                <button type="button" class="btn btn-primario">
+                    Registrar rescate
+                </button>
+
+                <button type="button" class="btn btn-secundario">
+                    Ver información
+                </button>
+
+                <button type="button" class="btn btn-peligro">
+                    Eliminar registro
+                </button>
+            </div>
+        </section>
+
+        <!-- COMPONENTES DE FORMULARIOS -->
+        <section class="seccion">
+            <h2>2. Formularios</h2>
+            <p>Campos para registrar información de los animales rescatados.</p>
+
+            <form class="formulario">
+
+                <div class="campo">
+                    <label for="nombre">Nombre del animal:</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escriba el nombre del animal"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo de animal:</label>
+                    <select id="tipo" name="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="ubicacion">Lugar del rescate:</label>
+                    <input
+                        type="text"
+                        id="ubicacion"
+                        name="ubicacion"
+                        placeholder="Ingrese la ubicación"
+                    >
+                </div>
+
+                <button type="submit" class="btn btn-primario">
+                    Registrar información
+                </button>
+
+            </form>
+        </section>
+
+        <!-- TARJETAS DE ANIMALES -->
+        <section class="seccion">
+            <h2>3. Tarjetas de animales (Cards)</h2>
+            <p>Ejemplos de tarjetas para mostrar animales rescatados.</p>
+
+            <div class="grupo-tarjetas">
+
+                <article class="tarjeta">
+                    <div class="imagen-animal" role="img" aria-label="Perro">
+                        🐶
+                    </div>
+
+                    <div class="contenido-tarjeta">
+                        <h3>Max</h3>
+                        <p><strong>Tipo:</strong> Perro</p>
+                        <p><strong>Edad:</strong> 2 años</p>
+                        <p>Fue rescatado y necesita una familia que le brinde cariño.</p>
+
+                        <span class="badge badge-baja">Disponible</span>
+
+                        <button type="button" class="btn btn-primario">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-animal" role="img" aria-label="Gato">
+                        🐱
+                    </div>
+
+                    <div class="contenido-tarjeta">
+                        <h3>Luna</h3>
+                        <p><strong>Tipo:</strong> Gato</p>
+                        <p><strong>Edad:</strong> 1 año</p>
+                        <p>Fue encontrada en la calle y necesita un hogar seguro.</p>
+
+                        <span class="badge badge-media">En recuperación</span>
+
+                        <button type="button" class="btn btn-primario">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-animal" role="img" aria-label="Perro">
+                        🐕
+                    </div>
+
+                    <div class="contenido-tarjeta">
+                        <h3>Rocky</h3>
+                        <p><strong>Tipo:</strong> Perro</p>
+                        <p><strong>Edad:</strong> 3 años</p>
+                        <p>Necesita atención y ayuda urgente para recuperarse.</p>
+
+                        <span class="badge badge-alta">Caso urgente</span>
+
+                        <button type="button" class="btn btn-primario">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ETIQUETAS Y ALERTAS -->
+        <section class="seccion">
+            <h2>4. Alertas y etiquetas (Badges)</h2>
+            <p>Identificación visual de la urgencia de cada caso.</p>
+
+            <div class="grupo-badges">
+                <span class="badge badge-alta">Urgencia alta</span>
+                <span class="badge badge-media">Urgencia media</span>
+                <span class="badge badge-baja">Urgencia baja</span>
+            </div>
+
+            <div class="alerta alerta-exito">
+                Registro realizado correctamente.
+            </div>
+
+            <div class="alerta alerta-error">
+                Error: revise los datos ingresados.
+            </div>
+
+            <div class="alerta alerta-advertencia">
+                Atención: este animal necesita seguimiento.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <p>UI Kit - Sistema de Rescate y Adopción Animal</p>
+        <p>Proyecto académico | Diseño con HTML5 y CSS3</p>
+    </footer>
+
+</body>
+</html>
