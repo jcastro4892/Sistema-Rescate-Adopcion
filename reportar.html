@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportar un rescate</title>
+<link rel="stylesheet" href="ui-kit/style.css">
 </head>
 <body>
     <header>
@@ -23,90 +24,89 @@
             <p>Complete los campos solicitados para registrar la información del animal rescatado.
             Los campos marcados como obligatorios deben ser llenados.</p>
 
-            <form action="#" method="get">
-                <fieldset>
-                    <legend>Información del animal</legend>
+           
+<form action="#" method="get" class="formulario">
 
-                    <p>
-                        <label for="nombre-animal">Nombre o identificación del animal:</label>
-                        <input type="text" id="nombre-animal" name="nombre-animal"
-                               required minlength="2" maxlength="60">
-                    </p>
+    <fieldset>
+        <legend>Información del animal</legend>
 
-                    <p>
-                        <label for="tipo-animal">Tipo de animal:</label>
-                        <select id="tipo-animal" name="tipo-animal" required>
-                            <option value="">Seleccione una opción</option>
-                            <option value="perro">Perro</option>
-                            <option value="gato">Gato</option>
-                            <option value="otro">Otro</option>
-                        </select>
-                    </p>
+        <div class="campo">
+            <label for="nombre-animal">Nombre o identificación del animal:</label>
+            <input type="text" id="nombre-animal" name="nombre-animal" required minlength="2" maxlength="60">
+        </div>
 
-                    <p>
-                        <label for="sexo">Sexo:</label>
-                        <select id="sexo" name="sexo" required>
-                            <option value="">Seleccione una opción</option>
-                            <option value="macho">Macho</option>
-                            <option value="hembra">Hembra</option>
-                            <option value="desconocido">No identificado</option>
-                        </select>
-                    </p>
+        <div class="campo">
+            <label for="tipo-animal">Tipo de animal:</label>
+            <select id="tipo-animal" name="tipo-animal" required>
+                <option value="">Seleccione una opción</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="otro">Otro</option>
+            </select>
+        </div>
 
-                    <p>
-                        <label for="fecha-rescate">Fecha del rescate:</label>
-                        <input type="date" id="fecha-rescate" name="fecha-rescate" required>
-                    </p>
+        <div class="campo">
+            <label for="sexo">Sexo:</label>
+            <select id="sexo" name="sexo" required>
+                <option value="">Seleccione una opción</option>
+                <option value="macho">Macho</option>
+                <option value="hembra">Hembra</option>
+                <option value="desconocido">No identificado</option>
+            </select>
+        </div>
 
-                    <p>
-                        <label for="lugar">Lugar donde fue encontrado:</label>
-                        <input type="text" id="lugar" name="lugar" required maxlength="120">
-                    </p>
+        <div class="campo">
+            <label for="fecha-rescate">Fecha del rescate:</label>
+            <input type="date" id="fecha-rescate" name="fecha-rescate" required>
+        </div>
 
-                    <p>
-                        <label for="estado">Estado del animal:</label>
-                        <select id="estado" name="estado" required>
-                            <option value="">Seleccione una opción</option>
-                            <option value="estable">Estable</option>
-                            <option value="atencion">Requiere atención veterinaria</option>
-                            <option value="recuperacion">En recuperación</option>
-                        </select>
-                    </p>
-                </fieldset>
+        <div class="campo">
+            <label for="lugar">Lugar donde fue encontrado:</label>
+            <input type="text" id="lugar" name="lugar" required maxlength="120">
+        </div>
 
-                <fieldset>
-                    <legend>Datos de la persona que reporta</legend>
+        <div class="campo">
+            <label for="estado">Estado del animal:</label>
+            <select id="estado" name="estado" required>
+                <option value="">Seleccione una opción</option>
+                <option value="estable">Estable</option>
+                <option value="atencion">Requiere atención veterinaria</option>
+                <option value="recuperacion">En recuperación</option>
+            </select>
+        </div>
+    </fieldset>
 
-                    <p>
-                        <label for="responsable">Nombre del responsable:</label>
-                        <input type="text" id="responsable" name="responsable"
-                               required minlength="3" maxlength="80">
-                    </p>
+    <fieldset>
+        <legend>Datos de la persona que reporta</legend>
 
-                    <p>
-                        <label for="correo">Correo electrónico:</label>
-                        <input type="email" id="correo" name="correo" required>
-                    </p>
+        <div class="campo">
+            <label for="responsable">Nombre del responsable:</label>
+            <input type="text" id="responsable" name="responsable" required minlength="3" maxlength="80">
+        </div>
 
-                    <p>
-                        <label for="telefono">Teléfono de contacto:</label>
-                        <input type="tel" id="telefono" name="telefono"
-                               required pattern="[0-9+() -]{7,20}"
-                               title="Ingrese un teléfono de 7 a 20 caracteres numéricos o símbolos permitidos.">
-                    </p>
+        <div class="campo">
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+        </div>
 
-                    <p>
-                        <label for="observaciones">Observaciones adicionales:</label>
-                        <textarea id="observaciones" name="observaciones"
-                                  rows="5" cols="40" maxlength="500"></textarea>
-                    </p>
-                </fieldset>
+        <div class="campo">
+            <label for="telefono">Teléfono de contacto:</label>
+            <input type="tel" id="telefono" name="telefono" required pattern="[0-9+() -]{7,20}" title="Ingrese un teléfono de 7 a 20 caracteres numéricos o símbolos permitidos.">
+        </div>
 
-                <p>
-                    <button type="submit">Enviar reporte</button>
-                    <button type="reset">Limpiar formulario</button>
-                </p>
-            </form>
+        <div class="campo">
+            <label for="observaciones">Observaciones adicionales:</label>
+            <textarea id="observaciones" name="observaciones" rows="5" maxlength="500"></textarea>
+        </div>
+    </fieldset>
+
+    <div class="grupo-botones">
+        <button type="submit" class="btn btn-primario">Enviar reporte</button>
+        <button type="reset" class="btn btn-secundario">Limpiar formulario</button>
+    </div>
+
+</form>
+
         </section>
     </main>
 

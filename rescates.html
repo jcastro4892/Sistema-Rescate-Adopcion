@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro de rescates</title>
+<link rel="stylesheet" href="ui-kit/style.css">
 </head>
 <body>
     <header>
@@ -23,45 +24,47 @@
             <p>La siguiente tabla contiene datos de ejemplo para mostrar cómo se organizarán
             los reportes dentro del sistema.</p>
 
-            <table>
-                <caption>Ejemplo de animales registrados como rescatados</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">N.º</th>
-                        <th scope="col">Animal</th>
-                        <th scope="col">Tipo</th>
-                        <th scope="col">Fecha del rescate</th>
-                        <th scope="col">Lugar</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">1</th>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>2026-10-15</td>
-                        <td>Sector Centro</td>
-                        <td>En recuperación</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2</th>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>2026-10-18</td>
-                        <td>Sector Norte</td>
-                        <td>Estable</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">3</th>
-                        <td>Rocky</td>
-                        <td>Perro</td>
-                        <td>2026-10-21</td>
-                        <td>Sector Sur</td>
-                        <td>Requiere atención veterinaria</td>
-                    </tr>
-                </tbody>
-            </table>
+           
+<div class="grupo-tarjetas">
+
+    <article class="tarjeta">
+        <div class="imagen-animal" role="img" aria-label="Perro">🐶</div>
+        <div class="contenido-tarjeta">
+            <h3>Max</h3>
+            <p><strong>N.º:</strong> 1</p>
+            <p><strong>Tipo:</strong> Perro</p>
+            <p><strong>Fecha:</strong> 15 de octubre de 2026</p>
+            <p><strong>Lugar:</strong> Sector Centro</p>
+            <span class="badge badge-media">En recuperación</span>
+        </div>
+    </article>
+
+    <article class="tarjeta">
+        <div class="imagen-animal" role="img" aria-label="Gato">🐱</div>
+        <div class="contenido-tarjeta">
+            <h3>Luna</h3>
+            <p><strong>N.º:</strong> 2</p>
+            <p><strong>Tipo:</strong> Gato</p>
+            <p><strong>Fecha:</strong> 18 de octubre de 2026</p>
+            <p><strong>Lugar:</strong> Sector Norte</p>
+            <span class="badge badge-baja">Estable</span>
+        </div>
+    </article>
+
+    <article class="tarjeta">
+        <div class="imagen-animal" role="img" aria-label="Perro">🐕</div>
+        <div class="contenido-tarjeta">
+            <h3>Rocky</h3>
+            <p><strong>N.º:</strong> 3</p>
+            <p><strong>Tipo:</strong> Perro</p>
+            <p><strong>Fecha:</strong> 21 de octubre de 2026</p>
+            <p><strong>Lugar:</strong> Sector Sur</p>
+            <span class="badge badge-alta">Requiere atención veterinaria</span>
+        </div>
+    </article>
+
+</div>
+
         </section>
 
         <section aria-labelledby="pasos">
